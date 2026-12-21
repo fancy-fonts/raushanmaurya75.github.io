@@ -1,1 +1,3 @@
 google.com, pub-5335259902955088, DIRECT, f08c47fec0942fa0
+rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
+openx.com, 692224695, DIRECT, 6a698e2ec38604c6
